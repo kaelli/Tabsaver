@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>TabSaver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>TabSaver</h1>
+      <p class="subtitle">标签页管理助手</p>
+    </div>
+    
+    <div class="tab-count">
+      <span class="count-label">当前可收录标签页</span>
+      <span class="count-number" id="tabCount">--</span>
+    </div>
+    
+    <button class="btn-primary" id="saveAndCloseBtn">
+      <span class="btn-icon">📥</span>
+      <span class="btn-text">一键收录并关闭</span>
+    </button>
+    
+    <div class="status" id="status"></div>
+    
+    <div class="stats" id="stats"></div>
+    <button class="btn-secondary" id="viewSavedBtn">📋 查看已收录</button>
+    
+    <div class="actions-row">
+      <button class="btn-action" id="exportBtn" title="导出备份">💾 导出备份</button>
+    </div>
+    
+    <div class="footer">
+      <p>收录后可在新标签页中查看和恢复</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

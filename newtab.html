@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>新标签页 - TabSaver</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="page-header">
+      <h1>TabSaver</h1>
+      <p>你收录的标签页都在这里，点击即可恢复</p>
+    </div>
+    <div class="tab-bar" id="tabBar">
+      <!-- JS 动态渲染 Tab 项 -->
+    </div>
+    <div class="toolbar">
+      <button class="toolbar-btn" id="importBtn">📂 导入备份</button>
+      <button class="toolbar-btn" id="exportBtn">💾 导出备份</button>
+      <input type="file" id="importFile" accept=".json" style="display: none;">
+    </div>
+    <div class="first-install-banner" id="firstInstallBanner" style="display: none;">
+      <p>👋 欢迎使用 TabSaver！如果你之前使用过本插件，可以导入备份文件恢复数据。</p>
+      <button class="btn-import-banner" id="importBannerBtn">导入备份文件</button>
+      <button class="btn-dismiss" id="dismissBanner">✕</button>
+    </div>
+    <div id="sessionsContainer">
+      <!-- 会话列表将在这里渲染 -->
+    </div>
+  </div>
+  <script src="newtab.js"></script>
+</body>
+</html>
